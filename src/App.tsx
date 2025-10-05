@@ -3,7 +3,7 @@ import { useDropzone } from 'react-dropzone';
 import { Sun, Moon, Upload, Download, Wand2, XCircle, Image as ImageIcon, Sparkles } from 'lucide-react';
 import { backgroundSyncManager } from './utils/backgroundSync';
 
-const API_KEY = 'CXsy63vNNCsReKGEdgArkoW3';
+const API_KEY = import.meta.env.VITE_REMOVEBG_API_KEY;
 
 interface DownloadFormat {
   name: string;
