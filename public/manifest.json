@@ -1,0 +1,27 @@
+{
+  "name": "RemoveAI - Remove Background",
+  "short_name": "RemoveAI",
+  "description": "Remove image background with AI technology",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "categories": ["photo", "productivity"],
+  "lang": "en",
+  "iarc_rating_id": "e58b68f2-1db3-4b29-9ef6-71d9355d5c5c",
+  "prefer_related_applications": false,
+  "related_applications": []
+}
